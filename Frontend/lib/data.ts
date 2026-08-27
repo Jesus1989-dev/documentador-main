@@ -42,7 +42,7 @@ export interface Actividad {
   fechaInicio: string
   fechaFin: string
   avance: number
-  entregableStatus: 'Pendiente' | 'Cargado' | 'Aprobado' | 'Rechazado' | 'Firmado'
+  entregableStatus: 'Pendiente' | 'Cargado' | 'En Revisión' | 'Aprobado' | 'Rechazado' | 'Firmado'
 }
 
 export interface Iniciativa {

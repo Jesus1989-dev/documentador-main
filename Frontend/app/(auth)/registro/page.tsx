@@ -6,12 +6,12 @@ import AuthShell from '../../../components/auth/AuthShell'
 import { usuariosService } from '../../../lib/usuariosService'
 
 const roles = ['Administrador', 'Editor', 'Revisor', 'Analista', 'Invitado']
-const [error, setError] = useState('')
 
 export default function RegistroPage() {
   const [show, setShow] = useState(false)
   const [loading, setLoading] = useState(false)
   const [sent, setSent] = useState(false)
+  const [error, setError] = useState('')
   const [form, setForm] = useState({
     name: '', email: '', org: '', role: 'Analista', password: '', terms: false,
   })
