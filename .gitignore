@@ -1,0 +1,22 @@
+# Next.js
+Frontend/.next/
+Frontend/*.tsbuildinfo
+
+# Node
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+.env.local
+Backend/.env
+Frontend/.env.local
+
+# Build
+dist/
+build/
+ZIP/
